@@ -32,12 +32,20 @@ By Dana Price, Dan Banta, Daniel Xu, Mark Sturdevant
 
 # Overview
 
-Migrating a traditional WAS application from on-premise to running in a Liberty container on IBM Cloud Private. Using Transformation Advisor and Microclimate to move the application and then enhancing the application to leverage Watson services available on ICP.
+# App Modernization using Transformation Advisor and Microclimate
+
+In this code pattern, we will use Transformation Advisor to evaluate an on-premise traditional WebSphere application for deployment on public and/or private cloud environments. We'll use Transformation Advisor's integration with Microclimate to deploy the app in a Liberty container running on IBM Cloud Private. We'll also download the generated migration bundle and use its Helm chart to deploy the containerized app to IBM Cloud Kubernetes Service (on IBM Cloud Public).
+
+A sample web app is provided to demonstrate migration from on-premise to the cloud.
 
 When the reader has completed this code pattern, they will understand how to:
 
-* goal 1
-* goal 2
+* Use Transformation Advisor to create a custom Data Collector
+* Run the custom Data Collector to analyze a traditional WebSphere app
+* Review the Transformation Advisor reports to see migration complexity, cost, and recommendations
+* Generate artifacts to containerize the app
+* Move the modernized app to IBM Cloud Private using Microclimate
+* Move the modernized app to IBM Cloud Kubernetes Service using a generated migration bundle
 
 # Flow
 
