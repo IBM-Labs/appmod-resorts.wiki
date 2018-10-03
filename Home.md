@@ -12,7 +12,7 @@ Cloud
 
 # Introduction
 
-If you have existing on-premise WebSphere Application Server apps and can benefit by moving them to the cloud, this code pattern is for you. We'll use a simple app to show you how to run a custom Data Collector to analyze an app and provide recommendations, cost estimates, and detailed reports to help with any transformation project. Transformation Advisor will automatically generate the artifacts you need to get your application deployed and running in a Liberty container on the cloud. We'll use Microclimate to deploy the sample app to IBM Cloud Private or use a generated migration bundle and Helm chart to deploy the app to IBM Cloud Kubernetes Service (on public IBM Cloud).
+If you have existing on-premise WebSphere Application Server apps and can benefit by moving them to the cloud, this code pattern is for you. We'll use a simple demo app to show you how to run a custom Data Collector to analyze an app and provide recommendations, cost estimates, and detailed reports to help with your transformation project. We'll also generate the artifacts you need and get your application deployed and running in a Liberty container on the cloud.
 
 # Author
 
@@ -34,7 +34,7 @@ By Dana Price, Dan Banta, Daniel Xu, Mark Sturdevant
 
 # App Modernization using Transformation Advisor and Microclimate
 
-In this code pattern, we will use Transformation Advisor to evaluate an on-premise traditional WebSphere application for deployment on public and/or private cloud environments. We'll use Transformation Advisor's integration with Microclimate to deploy the app in a Liberty container running on IBM Cloud Private. We'll also download the generated migration bundle and use its Helm chart to deploy the containerized app to IBM Cloud Kubernetes Service (on IBM Cloud Public).
+In this code pattern, we will use Transformation Advisor to evaluate an on-premise traditional WebSphere application for deployment on public and/or private cloud environments. We'll use Transformation Advisor's integration with Microclimate to deploy the app in a Liberty container running on IBM Cloud Private. We'll also download the generated migration bundle and use its Helm chart to deploy the containerized app to IBM Cloud Kubernetes Service (public cloud).
 
 A sample web app is provided to demonstrate migration from on-premise to the cloud.
 
