@@ -28,7 +28,7 @@ By Dana Price, Dan Banta, Daniel Xu, Mark Sturdevant
 
 # Video
 
-* https://youtu.be/YJnn4egz1kU
+* https://youtu.be/lzFI4e3Ed68
 
 # Overview
 
