@@ -76,10 +76,13 @@ When the reader has completed this code pattern, they will understand how to:
 # Blog
 
 ## Blog Title
+IBM Cloud Transformation Advisor - the ideal On-Ramp to the Cloud
 
 ## Blog Author
+Dana Price
 
 ## Blog Content
+https://ibm.ent.box.com/notes/314595294221?s=5dcklwmo9095bcvq1oayslw4crqb5wv4
 
 # Links
 * [Transformation Advisor introductory video](https://www.youtube.com/watch?v=yBZVb0KfPlc)
